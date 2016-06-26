@@ -26,7 +26,7 @@ internal class Todo : ModelBase
 From the class above, we wish to have the properties ```Description``` and ```Date``` as columns in our ListView. To do that, we simply add the attribute [ListViewColumn](https://github.com/nyingi/DashMVVM/wiki/ListViewColumnAttribute#listviewcolumnattribute) to each of the properties so that it looks as below.
 
 ```C#
-internal class Todo : ModelBase
+internal class Todo
 {
 	public Todo()
 	{
@@ -67,3 +67,18 @@ Binder.Apply();
 Where ```lvTodos``` is the name of our ListView.
 
 That's it, once apply is called, our list will have the column's displayed with widths in the ratio's specified by the weights. Additionally, DashMVVM is smart enough to resize the columns when the size of the ListView changes.
+
+##2. Populating The ListView
+
+With our ViewModel setup as above, we simply adjust our binding to look as below.
+```C#
+Binder.Bind(lvTodos, obj => obj.Columns, vm => vm.ListOfTodos);
+**Binder.Bind(lvTodos, obj => obj.Items, vm => vm.ListOfTodos)**
+Binder.Apply();
+```
+
+Our list gets populated and whenever the ListOfTodos changes in the ViewModel, the change is reflected in our ListView.
+
+##3. See Also
+### 3.1 ListViewColumn(https://github.com/nyingi/DashMVVM/wiki/ListViewColumnAttribute#listviewcolumnattribute) Attribute
+
