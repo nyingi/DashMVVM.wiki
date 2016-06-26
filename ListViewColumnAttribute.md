@@ -10,6 +10,6 @@ The ListViewColumnAttribute allows us to mark which properties of an object will
 * The second parameter '2' is the width of the column specified as a weight. The bigger this value relative to weights given to other columns the wider the column will be.
 
 ##Usage
-
+You can get more information on how to use this attribute at [https://github.com/nyingi/DashMVVM/wiki/ListViews#1-column-headers-support](https://github.com/nyingi/DashMVVM/wiki/ListViews#1-column-headers-support)
 
 
