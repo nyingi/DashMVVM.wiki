@@ -7,7 +7,9 @@ This page details how to take advantage of DashMVVM's ListView support.
 ##1. Column Headers Support
 DashMVVM's ListView support requires that a ListView be bound to an object of type ```List<T>```. In our example ```T``` will be the class ```Todo``` which is available in the example project [https://github.com/nyingi/FeatherTodo](https://github.com/nyingi/FeatherTodo).
 
+### 1.1 Preparing Class Todo
 Our class starts out as below.
+
 ```C#
 internal class Todo : ModelBase
 {
@@ -39,3 +41,29 @@ internal class Todo : ModelBase
 }
 ```
 
+### 1.2 Triggering creation of column headers
+
+In our ViewModel, we'll have a list of type Todo.
+```C#
+List<Todo> _listOfTodos;
+public List<Todo> ListOfTodos
+{
+	get
+	{
+		return _listOfTodos;
+	}
+	set
+	{
+		SetField(ref _listOfTodos, value);
+	}
+}
+```
+
+In our View, we bind to the above list as show below
+```C#
+Binder.Bind(lvTodos, obj => obj.Columns, vm => vm.ListOfTodos);
+Binder.Apply();
+```
+Where ```lvTodos``` is the name of our ListView.
+
+That's it, once apply is called, our list will have the column's displayed with widths in the ratio's specified by the weights. Additionally, DashMVVM is smart enough to resize the columns when the size of the ListView changes.
