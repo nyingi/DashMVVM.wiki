@@ -21,7 +21,7 @@ internal class Todo : ModelBase
 		
 }
 ```
-From the class above, we wish to have the properties ```Description``` and ```Date``` as columns in our ListView. To do that, we simply add the attribute ```ListViewColumn``` to each of the properties so that it looks as below.
+From the class above, we wish to have the properties ```Description``` and ```Date``` as columns in our ListView. To do that, we simply add the attribute [ListViewColumn](https://github.com/nyingi/DashMVVM/wiki/ListViewColumnAttribute#listviewcolumnattribute) to each of the properties so that it looks as below.
 
 ```C#
 internal class Todo : ModelBase
