@@ -80,5 +80,5 @@ Binder.Apply();
 Our list gets populated and whenever the ListOfTodos changes in the ViewModel, the change is reflected in our ListView.
 
 ##3. See Also
-### 3.1 ListViewColumn(https://github.com/nyingi/DashMVVM/wiki/ListViewColumnAttribute#listviewcolumnattribute) Attribute
+3.1 ListViewColumn(https://github.com/nyingi/DashMVVM/wiki/ListViewColumnAttribute#listviewcolumnattribute) Attribute
 
