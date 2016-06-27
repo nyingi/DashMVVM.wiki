@@ -1,4 +1,4 @@
-Welcome to the DashMVVM wiki, we are a bit sparse at the moment but unfortunately we are at a bit shorthanded.
+Welcome to the DashMVVM wiki, we are a bit sparse at the moment but unfortunately we are a bit shorthanded currently.
 Nevertheless, we work everyday to build out the documentation to the level we feel it should be, please bear with us. :)
 
 
